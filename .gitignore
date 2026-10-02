@@ -1,0 +1,24 @@
+# Maven and Java build output
+target/
+*.class
+*.log
+hs_err_pid*
+replay_pid*
+
+# Local IDE files
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+.classpath
+.project
+.settings/
+out/
+
+# Local environment and OS files
+.env
+.env.*
+!.env.example
+.DS_Store
+Thumbs.db
