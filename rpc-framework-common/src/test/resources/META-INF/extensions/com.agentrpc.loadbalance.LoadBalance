@@ -1,0 +1,2 @@
+loadBalance=com.agentrpc.loadbalance.loadbalancer.ConsistentHashLoadBalance
+loadBalanceNew=com.agentrpc.loadbalance.loadbalancer.ConsistentHashLoadBalanceNew
