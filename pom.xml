@@ -48,6 +48,7 @@
         <maven.surefire.plugin.version>3.5.5</maven.surefire.plugin.version>
     </properties>
     <modules>
+        <module>rpc-framework-simple</module>
         <module>rpc-framework-common</module>
     </modules>
     <dependencyManagement>
